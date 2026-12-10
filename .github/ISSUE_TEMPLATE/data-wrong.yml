@@ -1,0 +1,32 @@
+name: Something looks wrong
+description: A road, building, place, bus route or number that does not match reality
+title: "[city] Looks wrong: "
+labels: ["status:new", "kind:data-wrong", "source:github-issue"]
+body:
+  - type: dropdown
+    id: city
+    attributes:
+      label: Which twin?
+      options:
+        - Global Traffic Twin page
+        - Birmingham
+        - Inner London
+        - Abu Dhabi
+        - Dubai
+        - Riyadh
+        - Doha
+        - GitHub page
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What looks wrong, and where?
+      description: For example a street name, junction or landmark nearby.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the view (optional)

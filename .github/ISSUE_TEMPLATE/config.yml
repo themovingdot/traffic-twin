@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send feedback without a GitHub account
+    url: https://themovingdot.github.io/traffic-twin/#feedback
+    about: A short form on the Traffic Twin page. Nothing is public.
+  - name: Business enquiries
+    url: https://themovingdot.com
+    about: A twin for your city or scheme.

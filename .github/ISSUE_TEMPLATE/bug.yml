@@ -1,0 +1,41 @@
+name: Something is broken
+description: A button, map, page or Copilot answer does not work as it should
+title: "[city] Bug: "
+labels: ["status:new", "kind:bug", "source:github-issue"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping. Please don't include personal details. Traffic in the twins is simulated, not today's live traffic."
+  - type: dropdown
+    id: city
+    attributes:
+      label: Which twin?
+      options:
+        - Global Traffic Twin page
+        - Birmingham
+        - Inner London
+        - Abu Dhabi
+        - Dubai
+        - Riyadh
+        - Doha
+        - GitHub page
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the view (optional)
+      description: In a twin, "Copy link to this view" gives a link to exactly what you see.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser (optional)
+      placeholder: e.g. iPhone 15, Safari

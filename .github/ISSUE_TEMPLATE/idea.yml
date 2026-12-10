@@ -1,0 +1,28 @@
+name: Idea or suggestion
+description: Something you would like the twins to show or do
+title: "[city] Idea: "
+labels: ["status:new", "kind:idea", "source:github-issue"]
+body:
+  - type: dropdown
+    id: city
+    attributes:
+      label: For which twin?
+      options:
+        - Global Traffic Twin page
+        - Birmingham
+        - Inner London
+        - Abu Dhabi
+        - Dubai
+        - Riyadh
+        - Doha
+        - GitHub page
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would help you, and why?
+    validations:
+      required: true

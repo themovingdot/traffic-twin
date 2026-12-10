@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traffic Twin: one 3D map of the world with city traffic twins</title>
+<meta name="description" content="Pick a city or zoom into one and watch a simulated weekday of traffic in 3D. Birmingham, London, Dubai, Abu Dhabi, Riyadh and Doha.">
+<meta property="og:title" content="Traffic Twin">
+<meta property="og:description" content="One 3D map of the world with city traffic twins you can step into.">
+<meta property="og:image" content="img/globe.jpg">
+<style>
+:root{--bg:#0b0f14;--card:#141a22;--ink:#e9edf2;--mute:#9aa6b2;--acc:#e8642c;--line:#243040}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc)}main{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}h1{font-size:clamp(34px,6vw,56px);margin:0 0 8px;letter-spacing:-.02em}h1 b{color:var(--acc)}
+.lede{font-size:clamp(17px,2.2vw,21px);color:var(--mute);max-width:720px;margin:0 0 26px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:600;margin:0 10px 10px 0}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.hero{width:100%;border-radius:16px;border:1px solid var(--line);display:block}
+h2{font-size:26px;margin:56px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.city{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);display:block;transition:border-color .2s}
+.city:hover{border-color:var(--acc)}.city h3{margin:0 0 4px;font-size:19px}.city p{margin:0;color:var(--mute);font-size:14.5px}
+.city .n{color:var(--ink);font-weight:600}.soon{opacity:.55}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.feat b{display:block;margin-bottom:4px}
+.feat span{color:var(--mute);font-size:14.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.shots figure{margin:0}.shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.shots figcaption{color:var(--mute);font-size:14px;margin-top:6px}
+ul{color:var(--mute);padding-left:20px}li{margin:6px 0}li b{color:var(--ink)}
+footer{color:var(--mute);font-size:13.5px;border-top:1px solid var(--line);margin-top:64px;padding:22px 0 40px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Traffic <b>Twin</b></h1>
+  <p class="lede">One 3D map of the whole world, with city traffic twins you can step into. Pick a city, or just zoom into one, and watch a simulated weekday of traffic: every road, bus, metro and train.</p>
+  <a class="btn" href="https://traffictwin.themovingdot.com">Open Traffic Twin</a>
+  <a class="btn ghost" href="#cities">See the cities</a>
+</header>
+<img class="hero" src="img/globe.jpg" alt="The Traffic Twin world map with a pin for each city">
+
+<h2 id="cities">Cities</h2>
+<div class="grid">
+  <a class="city" href="https://birminghamtraffictwin.themovingdot.com/"><h3>Birmingham</h3><p><span class="n">A full 24-hour weekday.</span> 4,949 km of road, about 2.4 million vehicle trips, every bus, tram and train.</p></a>
+  <a class="city" href="https://londontraffictwin.themovingdot.com/"><h3>Inner London</h3><p><span class="n">Weekday morning peak.</span> 7,384 km of road, Underground, Overground, DLR and rail.</p></a>
+  <a class="city" href="https://dubaitraffictwin.themovingdot.com/"><h3>Dubai</h3><p><span class="n">Weekday morning.</span> The whole emirate, 16,586 km of road, Metro Red and Green lines.</p></a>
+  <a class="city" href="https://abudhabitraffictwin.themovingdot.com/"><h3>Abu Dhabi</h3><p><span class="n">Weekday morning.</span> From the islands to Musaffah, Khalifa City and Al Wathba.</p></a>
+  <a class="city" href="https://riyadhtraffictwin.themovingdot.com/"><h3>Riyadh</h3><p><span class="n">Weekday morning.</span> The whole city, 37,200 km of road, every bus route and Metro line.</p></a>
+  <a class="city" href="https://dohatraffictwin.themovingdot.com/"><h3>Doha</h3><p><span class="n">Weekday morning.</span> Greater Doha, Doha Metro, Lusail Tram and city buses.</p></a>
+  <div class="city soon"><h3>Coming next</h3><p>Amsterdam, Madrid, Dublin and Sydney.</p></div>
+</div>
+
+<h2>What you can do</h2>
+<div class="feat">
+  <div><b>World to city, seamlessly</b><span>One globe in the same 3D look everywhere. Zoom into a twin city and its full simulation appears in place.</span></div>
+  <div><b>3D and 2D</b><span>Switch between a 3D city and a flat map, and turn, tilt or orbit the camera.</span></div>
+  <div><b>Ask the Copilot</b><span>Slowest roads, how the day changes, compare cities. A question about a city opens that city's twin and answers there.</span></div>
+  <div><b>Reach and access</b><span>How far you get in 15 minutes on foot, by bike or by car, and access to every metro station.</span></div>
+  <div><b>On any phone</b><span>Runs in the browser. No install, no account.</span></div>
+</div>
+
+<h2>A look inside</h2>
+<div class="shots">
+  <figure><img src="img/doha.jpg" alt="Doha twin inside the world map" loading="lazy"><figcaption>Doha, opened from the world map</figcaption></figure>
+  <figure><img src="img/dubai.jpg" alt="Dubai in 3D" loading="lazy"><figcaption>Dubai in 3D</figcaption></figure>
+  <figure><img src="img/london.jpg" alt="Inner London in 3D" loading="lazy"><figcaption>Inner London</figcaption></figure>
+  <figure><img src="img/copilot.jpg" alt="Copilot answering a question about slow roads" loading="lazy"><figcaption>Copilot showing the slowest roads</figcaption></figure>
+</div>
+
+<h2>How it is built</h2>
+<ul>
+  <li><b>Simulated, not observed.</b> Traffic comes from public open data: census travel patterns, OpenStreetMap roads and public transport timetables, compared with public road counts where they exist. It shows a typical weekday, not today's traffic.</li>
+  <li><b>One template, many cities.</b> Each city is a "city pack" with its 3D style, behaviour, data layers, simulated day and Copilot settings, so new cities reuse the same build.</li>
+  <li><b>Open map stack.</b> Map by OpenFreeMap and OpenStreetMap contributors; 3D drawn with MapLibre and deck.gl.</li>
+</ul>
+
+<footer>
+  Traffic Twin is a research demonstrator by <a href="https://themovingdot.com">The Moving Dot Lab</a>, transport modelling and data analysis. Interested in a twin for your city or scheme? Get in touch through the website. Simulated figures are illustrative and are not official statistics.
+</footer>
+</main>
+</body>
+</html>
